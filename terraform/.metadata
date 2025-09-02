@@ -1,0 +1,7 @@
+{
+  "app_stack_name": "My Appstack_ku09v3",
+  "iac_type": "Terraform",
+  "provider": "aws",
+  "multi_env": false,
+  "exporter": "terraform"
+}
